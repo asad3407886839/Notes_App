@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "169251540736",
+    "project_id": "notesappfirebase-79c57",
+    "storage_bucket": "notesappfirebase-79c57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169251540736:android:4ace26ac6d3de9ddba6de5",
+        "android_client_info": {
+          "package_name": "com.example.notes_app_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcoPE2ZTS_sbtGdkYMC4bJeuPrg5U4200"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169251540736:android:2f122c6458bb3fecba6de5",
+        "android_client_info": {
+          "package_name": "nom.superioruniversity.notesappfirebase.notes_app_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcoPE2ZTS_sbtGdkYMC4bJeuPrg5U4200"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
